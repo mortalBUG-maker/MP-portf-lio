@@ -1,0 +1,8 @@
+{
+  "name": "Miguel Pedro Portfóilio",
+  "description": "Portfólio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
