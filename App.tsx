@@ -32,7 +32,7 @@ import webDesignImg from './src/assets/images/portfolio_web_design_1796219508048
 import graphicDesignImg from './src/assets/images/portfolio_graphic_design_1796219508210.jpg';
 import gameUiImg from './src/assets/images/portfolio_game_ui_1796219508790.jpg';
 import sketchbookImg from './src/assets/images/portfolio_illustration_sketch_1796219508966.jpg';
-import aboutMiguelImg from './src/assets/images/about_miguel_universe_1796219509160.jpg';
+import aboutMiguelImg from './src/assets/images/bastidores_notebook_chuva_1796390022130.jpg';
 
 const PROJECTS: ProjectItem[] = [
   {
@@ -509,7 +509,7 @@ const App: React.FC = () => {
                 {!aboutImageError ? (
                   <img
                     src={aboutMiguelImg}
-                    alt="Ilustração do espaço criativo de Miguel Pedro com monitor de design, livros, caderno de desenho e controle de videogame"
+                    alt="Ilustração de um jovem programando em seu notebook perto da janela enquanto chove lá fora"
                     referrerPolicy="no-referrer"
                     onError={() => setAboutImageError(true)}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 will-change-transform"
